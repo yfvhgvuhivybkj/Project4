@@ -1,0 +1,60 @@
+## Visual Studio temporary files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+bin/
+obj/
+
+## Visual Studio cache/options directory
+.vscode/
+
+## Rider
+.idea/
+
+## Logs
+*.log
+
+## Windows image file caches
+Thumbs.db
+
+## OS generated files
+Desktop.ini
+
+## NuGet
+*.nupkg
+packages/
+
+## Build directories
+Debug/
+Release/
+x64/
+x86/
+
+## Temporary files
+*.tmp
+*.temp
+
+## Generated files
+*.g.cs
+*.g.i.cs
+
+## Resharper
+_ReSharper*/
+*.DotSettings.user
+
+## Publish output
+publish/
+
+## Database files (if any)
+*.mdf
+*.ldf
+
+## Backup files
+*.bak
+
+## Others
+*.cache
